@@ -17,3 +17,4 @@ Thumbs.db
 
 # ---------- Orca 自動建立的 worktree ----------
 .ocrca/
+.orca/
